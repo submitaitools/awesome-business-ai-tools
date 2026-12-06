@@ -147,6 +147,7 @@ This list was curated by [SubmitAITools.org](https://submitaitools.org/) – you
 - [Describely](https://www.describely.ai/)
 - [Shopify Magic](https://www.shopify.com/magic)
 - [MarbleFlows](https://marbleflows.com/)
+- [Kling AI](https://kling.ai/) – AI product video, lifestyle photography, and brand-consistent creative generation for e-commerce merchants, with official OAuth 2.1 MCP automation (`https://kling.ai/mcp/plugin`).
 
 ---
 
