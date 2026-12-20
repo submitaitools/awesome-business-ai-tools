@@ -27,6 +27,7 @@ This list was curated by [SubmitAITools.org](https://submitaitools.org/) – you
 - [Blue Dot](https://www.bluedotcorp.com/)
 - [Docyt AI](https://www.docyt.com/)
 - [Zeni](https://www.zeni.ai/)
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ---
 
