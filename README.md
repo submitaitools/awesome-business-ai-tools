@@ -99,6 +99,7 @@ This list was curated by [SubmitAITools.org](https://submitaitools.org/) – you
 - [Lyne.ai](https://www.lyne.ai/)
 - [Humantic AI](https://humantic.ai/)
 - [Close](https://close.com/)
+- [Autotouch AI](https://www.autotouch.ai/)
 
 ---
 
